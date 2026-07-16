@@ -1,0 +1,392 @@
+/* پس‌زمینه اصلی */
+body{
+  background:#07070d;
+  color:#fff;
+  font-family:sans-serif;
+  overflow-x:hidden;
+}
+
+/* هدر */
+.header{
+  width:100%;
+  padding:14px;
+  background:#0f0f18;
+  border-bottom:1px solid #2a2a3a;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  animation:fadeIn 1s ease;
+}
+.logo{
+  font-size:22px;
+  font-weight:bold;
+  background:linear-gradient(90deg,#c46cff,#ffcc00,#00eaff);
+  -webkit-background-clip:text;
+  color:transparent;
+  animation:glowLogo 2s infinite alternate;
+}
+
+/* بنر */
+.hero{
+  text-align:center;
+  margin-bottom:20px;
+  padding:20px;
+  background:rgba(255,255,255,0.05);
+  border-radius:14px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.1);
+  animation:slideUp 0.8s ease;
+}
+.hero h1{
+  font-size:26px;
+  background:linear-gradient(90deg,#c46cff,#ffcc00,#00eaff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+/* گرید آهنگ‌ها */
+.song-grid{
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+}
+
+/* کارت آهنگ */
+.song-card{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:18px;
+  padding:16px;
+  backdrop-filter:blur(12px);
+  box-shadow:0 0 25px rgba(196,108,255,0.25);
+  animation:cardEnter 0.7s ease;
+}
+
+/* کاور */
+.song-cover{
+  width:100%;
+  height:180px;
+  border-radius:14px;
+  overflow:hidden;
+  position:relative;
+  animation:zoomIn 1s ease;
+}
+.song-cover img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.song-cover::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(135deg,rgba(196,108,255,0.4),rgba(255,204,0,0.3),rgba(0,234,255,0.4));
+  mix-blend-mode:overlay;
+}
+
+/* عنوان */
+.song-title{
+  font-size:20px;
+  margin-top:12px;
+  color:#e0b0ff;
+  animation:fadeIn 1s ease;
+}
+.song-artist{
+  font-size:14px;
+  color:#bbb;
+  margin-bottom:10px;
+  animation:fadeIn 1.2s ease;
+}
+
+/* پلیر */
+audio{
+  width:100%;
+  margin-top:10px;
+  animation:fadeIn 1.3s ease;
+}
+
+/* موج صوتی */
+.wave-canvas{
+  width:100%;
+  height:60px;
+  margin-top:10px;
+  background:#0f0f18;
+  border-radius:10px;
+  animation:fadeIn 1.4s ease;
+}
+
+/* آمار */
+.stats-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:12px;
+  font-size:14px;
+}
+.stat-item{
+  background:#1a1a25;
+  padding:6px 10px;
+  border-radius:10px;
+  animation:popIn 0.4s ease;
+}
+
+/* لایک */
+.like-row{
+  margin-top:12px;
+}
+.like-btn{
+  padding:10px 14px;
+  background:#1a1a25;
+  border:1px solid #c46cff;
+  border-radius:12px;
+  color:#c46cff;
+  font-size:15px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  transition:0.2s;
+}
+.like-btn:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 10px #c46cff;
+}
+.heart{
+  transition:0.3s;
+}
+.heart.filled{
+  color:#ff4b8b;
+  transform:scale(1.4) rotate(10deg);
+}
+
+/* ستاره‌ها */
+.stars{
+  display:flex;
+  gap:6px;
+  margin-top:12px;
+}
+.star{
+  font-size:22px;
+  color:#555;
+  cursor:pointer;
+  transition:0.2s;
+}
+.star:hover{
+  transform:scale(1.3);
+}
+.star.active{
+  color:#ffd700;
+  transform:scale(1.4);
+}
+
+/* اطلاعات آهنگ */
+.song-info{
+  margin-top:14px;
+  font-size:14px;
+  color:#ccc;
+  animation:fadeIn 1.5s ease;
+}
+
+/* متن آهنگ */
+.lyrics-box{
+  margin-top:14px;
+  font-size:14px;
+  color:#ccc;
+  animation:fadeIn 1.6s ease;
+}
+
+/* کامنت */
+.comment-box{
+  margin-top:14px;
+  background:#1a1a25;
+  padding:12px;
+  border-radius:12px;
+  animation:fadeIn 1.7s ease;
+}
+.comment-input{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background:#0f0f18;
+  color:#fff;
+}
+.comment-btn{
+  width:100%;
+  margin-top:8px;
+  padding:10px;
+  background:#c46cff;
+  border:none;
+  border-radius:10px;
+  color:#fff;
+  font-weight:bold;
+  transition:0.2s;
+}
+.comment-btn:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 10px #c46cff;
+}
+.comment-list div{
+  animation:slideComment 0.4s ease;
+}
+
+/* دکمه‌ها */
+.song-buttons{
+  display:flex;
+  gap:12px;
+  margin-top:14px;
+}
+.btn{
+  flex:1;
+  padding:10px;
+  background:#26263a;
+  border-radius:12px;
+  text-align:center;
+  color:#fff;
+  font-size:14px;
+  transition:0.2s;
+}
+.btn:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 10px #00eaff;
+}
+.btn.outline{
+  background:transparent;
+  border:1px solid #444;
+}
+
+/* فوتر */
+.footer{
+  text-align:center;
+  padding:14px;
+  margin-top:30px;
+  color:#888;
+  animation:fadeIn 2s ease;
+}
+
+/* انیمیشن‌ها */
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes slideUp{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes cardEnter{
+  from{opacity:0;transform:translateY(30px) scale(0.95)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes zoomIn{
+  from{transform:scale(1.2);opacity:0}
+  to{transform:scale(1);opacity:1}
+}
+@keyframes popIn{
+  from{transform:scale(0.7);opacity:0}
+  to{transform:scale(1);opacity:1}
+}
+@keyframes slideComment{
+  from{opacity:0;transform:translateX(-20px)}
+  to{opacity:1;transform:translateX(0)}
+}
+@keyframes glowLogo{
+  from{text-shadow:0 0 10px #c46cff}
+  to{text-shadow:0 0 20px #00eaff}
+}.hamburger{
+  position:fixed;
+  top:15px;
+  right:15px;
+  font-size:28px;
+  color:#ffcc00;
+  cursor:pointer;
+  z-index:9999;
+  background:#1a1a25;
+  padding:10px 14px;
+  border-radius:12px;
+  box-shadow:0 0 15px rgba(255,204,0,0.4);
+  transition:0.3s;
+}
+.hamburger:hover{
+  transform:scale(1.1);
+}
+
+.menu{
+  position:fixed;
+  top:0;
+  right:-260px;
+  width:260px;
+  height:100%;
+  background:rgba(10,10,20,0.95);
+  backdrop-filter:blur(12px);
+  border-left:1px solid rgba(255,255,255,0.1);
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  transition:0.4s;
+  z-index:9998;
+}
+.menu a{
+  color:#fff;
+  text-decoration:none;
+  font-size:16px;
+  padding:10px;
+  border-radius:10px;
+  background:rgba(255,255,255,0.05);
+  transition:0.3s;
+}
+.menu a:hover{
+  background:#c46cff;
+  transform:translateX(-6px);
+}
+.menu.show{
+  right:0;
+}.hamburger{
+  position:fixed;
+  top:15px;
+  right:15px;
+  font-size:28px;
+  color:#ffcc00;
+  cursor:pointer;
+  z-index:9999;
+  background:#1a1a25;
+  padding:10px 14px;
+  border-radius:12px;
+  box-shadow:0 0 15px rgba(255,204,0,0.4);
+  transition:0.3s;
+}
+.hamburger:hover{
+  transform:scale(1.1);
+}
+
+.menu{
+  position:fixed;
+  top:0;
+  right:-260px;
+  width:260px;
+  height:100%;
+  background:rgba(10,10,20,0.95);
+  backdrop-filter:blur(12px);
+  border-left:1px solid rgba(255,255,255,0.1);
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  transition:0.4s;
+  z-index:9998;
+}
+.menu a{
+  color:#fff;
+  text-decoration:none;
+  font-size:16px;
+  padding:10px;
+  border-radius:10px;
+  background:rgba(255,255,255,0.05);
+  transition:0.3s;
+}
+.menu a:hover{
+  background:#c46cff;
+  transform:translateX(-6px);
+}
+.menu.show{
+  right:0;
+}

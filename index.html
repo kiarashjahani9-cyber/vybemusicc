@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head><link rel="icon" type="image/png" href="assets/logo.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- سئوی کامل سایت -->
+<meta name="description" content="VYBE MUSIC یک سایت واقعی برای دانلود آهنگ، پخش آنلاین، کاور اصلی آهنگ‌ها، جدیدترین موزیک‌ها، محبوب‌ترین آهنگ‌ها، رتبه‌بندی حرفه‌ای، پلی‌لیست‌ها و امکان قرار دادن آهنگ شما در سایت با مدیریت آقای جهانی و شماره تماس 09926956405 است.">
+<meta name="keywords" content="دانلود آهنگ, پخش آنلاین, موزیک جدید, کاور آهنگ, محبوب‌ترین آهنگ‌ها, رتبه‌بندی آهنگ, پلی‌لیست, هنرمندان, ژانرها, VYBE MUSIC, آقای جهانی">
+
+<meta property="og:title" content="VYBE MUSIC | دانلود آهنگ و پخش آنلاین">
+<meta property="og:description" content="دانلود آهنگ، پخش آنلاین، کاور اصلی، جدیدترین موزیک‌ها، محبوب‌ترین آهنگ‌ها و امکان قرار دادن آهنگ شما در سایت با مدیریت آقای جهانی.">
+<meta property="og:image" content="https://YOURDOMAIN.com/assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOURDOMAIN.com">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "VYBE MUSIC",
+  "url": "https://YOURDOMAIN.com",
+  "description": "سایت VYBE MUSIC مرجع واقعی دانلود آهنگ، پخش آنلاین، کاور اصلی، جدیدترین موزیک‌ها، محبوب‌ترین آهنگ‌ها و امکان قرار دادن آهنگ شما در سایت با مدیریت آقای جهانی.",
+  "creator": {
+    "@type": "Person",
+    "name": "آقای جهانی"
+  }
+}
+</script>
+
+<title>VYBE MUSIC</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap');
+
+body{<header style="text-align:center; margin-top:20px;">
+  <img src="assets/logo.png" alt="VYBE MUSIC Logo" style="width:160px; border-radius:12px;">
+  <h1 style="color:#c46cff; font-family:'Vazirmatn';">VYBE MUSIC</h1>
+</header>
+  margin:0;
+  padding:0;
+  background: radial-gradient(circle at top, #3b1f5f 0%, #07070d 40%, #000000 100%);
+  font-family:'Vazirmatn', sans-serif;
+  color:#fff;
+}
+
+/* دکمه همبرگر */
+.hamburger{
+  position:fixed;
+  top:15px;
+  right:15px;
+  font-size:30px;
+  color:#ffcc00;
+  cursor:pointer;
+  z-index:9999;
+  background:#0d0d16;
+  padding:12px 16px;
+  border-radius:14px;
+  box-shadow:0 0 20px rgba(255,204,0,0.5);
+  transition:0.3s;
+}
+.hamburger:hover{
+  transform:scale(1.12);
+}
+
+/* منوی همبرگر */
+.menu{
+  position:fixed;
+  top:0;
+  right:-300px;
+  width:300px;
+  height:100%;
+  background:rgba(10,10,20,0.95);
+  backdrop-filter:blur(18px);
+  border-left:1px solid rgba(255,255,255,0.15);
+  padding:25px;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  transition:0.45s;
+  z-index:9998;
+  box-shadow:-5px 0 25px rgba(0,0,0,0.5);
+  overflow-y:auto;
+}
+.menu.show{
+  right:0;
+}
+.menu a{
+  color:#fff;
+  text-decoration:none;
+  font-size:17px;
+  padding:12px;
+  border-radius:12px;
+  background:rgba(255,255,255,0.06);
+  transition:0.3s;
+  border:1px solid rgba(255,255,255,0.08);
+}
+.menu a:hover{
+  background:#c46cff;
+  transform:translateX(-8px);
+  box-shadow:0 0 15px rgba(196,108,255,0.6);
+}
+
+/* باکس تماس داخل منو */
+.contact-box{
+  margin-top:20px;
+  padding:14px;
+  background:rgba(255,255,255,0.08);
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,0.15);
+  color:#ffcc00;
+  font-size:15px;
+  line-height:1.7;
+  box-shadow:0 0 15px rgba(255,204,0,0.3);
+}
+.contact-box b{
+  font-size:18px;
+  color:#fff;
+}
+
+/* محتوای اصلی */
+.main-hero{
+  text-align:center;
+  padding-top:90px;
+  padding-bottom:20px;
+}
+.main-hero h1{
+  font-size:32px;
+  text-shadow:0 0 18px rgba(196,108,255,0.8);
+}
+.main-hero p{
+  font-size:16px;
+  color:#ffcc99;
+}
+
+/* لیست آهنگ‌ها */
+.songs-section{
+  padding:20px;
+}
+.song-box{
+  background:#111;
+  padding:15px;
+  border-radius:12px;
+  margin-bottom:20px;
+  box-shadow:0 0 15px rgba(255,255,255,0.1);
+}
+.song-box h3{
+  margin-top:0;
+}
+.cover{
+  width:120px;
+  border-radius:10px;
+  box-shadow:0 0 15px rgba(196,108,255,0.6);
+}
+.btn{
+  display:block;
+  margin-top:15px;
+  padding:10px;
+  background:#c46cff;
+  color:white;
+  text-decoration:none;
+  border-radius:10px;
+  width:200px;
+  text-align:center;
+}
+.song-info{
+  margin-top:10px;
+  color:#ccc;
+  font-size:14px;
+}
+
+/* بخش سازندگان سایت */
+.vybe-creators{
+  width:100%;
+  text-align:center;
+  padding:30px;
+  margin-top:20px;
+  background:rgba(10,10,20,0.85);
+  backdrop-filter:blur(12px);
+  color:#ffcc00;
+  border-top:1px solid rgba(255,255,255,0.15);
+  box-shadow:0 -5px 25px rgba(0,0,0,0.4);
+}
+.vybe-creators h3{
+  font-size:22px;
+  margin-bottom:20px;
+  color:#ffffff;
+  text-shadow:0 0 12px #c46cff;
+}
+.creator-item{
+  margin:10px 0;
+  font-size:17px;
+}
+.creator-title{
+  color:#ffcc00;
+}
+.creator-name{
+  color:#ffffff;
+  font-weight:bold;
+}
+.creator-contact{
+  margin-top:25px;
+  font-size:16px;
+  color:#ffcc00;
+}
+.creator-phone{
+  font-size:22px;
+  font-weight:bold;
+  color:#ffffff;
+  text-decoration:none;
+  text-shadow:0 0 10px #c46cff;
+}
+
+/* فوتر تماس پایین صفحه */
+.vybe-footer{
+  width:100%;
+  text-align:center;
+  padding:25px;
+  background:rgba(10,10,20,0.85);
+  backdrop-filter:blur(12px);
+  color:#ffcc00;
+  font-size:16px;
+  border-top:1px solid rgba(255,255,255,0.15);
+  box-shadow:0 -5px 25px rgba(0,0,0,0.4);
+}
+.vybe-phone{
+  font-size:22px;
+  font-weight:bold;
+  color:#ffffff;
+  text-decoration:none;
+  text-shadow:0 0 10px #c46cff;
+  display:inline-block;
+  margin-bottom:10px;
+}
+.vybe-brand{
+  margin-top:10px;
+  font-size:18px;
+  color:#c46cff;
+  text-shadow:0 0 12px rgba(196,108,255,0.7);
+}
+</style>
+</head><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "VYBE MUSIC",
+  "url": "https://YOURDOMAIN.com",
+  "logo": "https://YOURDOMAIN.com/assets/logo.png",
+  "sameAs": [
+    "https://instagram.com/vybemusic",
+    "https://youtube.com/@vybemusic"
+  ]
+}
+</script>
+
+<body>
+
+<!-- دکمه همبرگر -->
+<div class="hamburger" onclick="toggleMenu()">☰</div>
+
+<!-- منوی همبرگر -->
+<div id="menu" class="menu">
+  <a href="index.html">خانه</a>
+  <a href="#songs">آهنگ‌ها</a>
+  <a href="#creators">سازندگان سایت</a>
+
+  <div class="contact-box">
+    برای اینکه آهنگ شما در سایت قرار بگیرد  
+    با شماره زیر تماس بگیرید:
+    <br><br>
+    <b>۰۹۹۲۶۹۵۶۴۰۵</b>
+  </div>
+</div>
+
+<!-- محتوای اصلی -->
+<section class="main-hero">
+  <h1>VYBE MUSIC</h1>
+  <p>دانلود آهنگ، پخش آنلاین، کاور اصلی، رتبه‌بندی حرفه‌ای و مدیریت توسط آقای جهانی.</p>
+</section>
+
+<!-- لیست اتوماتیک آهنگ‌ها -->
+<section class="songs-section" id="songs">
+  <h2>🎵 آهنگ‌های جدید</h2>
+  <div id="songsContainer"></div>
+</section>
+
+<!-- بخش سازندگان سایت -->
+<section class="vybe-creators" id="creators">
+  <h3>سازندگان سایت</h3>
+
+  <div class="creator-item">
+    <span class="creator-title">مدیر و سازنده اصلی:</span>
+    <span class="creator-name">آقای جهانی</span>
+  </div>
+
+  <div class="creator-item">
+    <span class="creator-title">طراح رابط کاربری (UI/UX):</span>
+    <span class="creator-name">آقای جهانی</span>
+  </div>
+
+  <div class="creator-item">
+    <span class="creator-title">توسعه‌دهنده فنی:</span>
+    <span class="creator-name">آقای جهانی</span>
+  </div>
+
+  <div class="creator-item">
+    <span class="creator-title">پشتیبانی و مدیریت آهنگ‌ها:</span>
+    <span class="creator-name">آقای جهانی</span>
+  </div>
+
+  <div class="creator-contact">
+    برای اینکه آهنگ شما در سایت قرار بگیرد  
+    با شماره زیر تماس بگیرید:
+    <br><br>
+    <a class="creator-phone" href="tel:09926956405">09926956405</a>
+  </div>
+</section>
+
+<!-- فوتر تماس پایین صفحه -->
+<footer class="vybe-footer">
+  برای اینکه آهنگ شما در سایت قرار بگیرد  
+  با شماره زیر تماس بگیرید:
+  <br><br>
+  <a class="vybe-phone" href="tel:09926956405">09926956405</a>
+  <div class="vybe-brand">آقای جهانی</div>
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById("menu").classList.toggle("show");
+}
+
+// خواندن آهنگ‌ها از JSON و ساخت اتوماتیک باکس‌ها
+fetch("data/songs.json")
+  .then(res => res.json())
+  .then(data => {
+    const container = document.getElementById("songsContainer");
+
+    Object.keys(data).forEach(key => {
+      const song = data[key];
+
+      const box = document.createElement("div");
+      box.className = "song-box";
+
+      box.innerHTML = `
+        <h3>${song.artist} – ${song.title}</h3>
+        <img class="cover" src="covers/${song.cover}" alt="${song.title}">
+        <br><br>
+        <audio controls>
+          <source src="music/${song.file}" type="audio/mpeg">
+        </audio>
+
+        <a class="btn"
+           href="music/${song.file}"
+           download="${song.artist} - ${song.title} (VYBE MUSIC).mp3">
+           دانلود آهنگ با مشخصات کامل
+        </a>
+
+        <div class="song-info">
+          کیفیت: ${song.quality}<br>
+          فرمت: ${song.format}
+        </div>
+      `;
+
+      container.appendChild(box);
+    });
+  });
+</script>
+
+</body>
+</html><a href="admin.html">پنل مدیریت</a>

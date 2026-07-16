@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>منوی همبرگر VYBE MUSIC</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap');
+
+body{
+  margin:0;
+  padding:0;
+  background: radial-gradient(circle at top, #3b1f5f 0%, #07070d 40%, #000000 100%);
+  font-family:'Vazirmatn', sans-serif;
+}
+
+/* دکمه همبرگر */
+.hamburger{
+  position:fixed;
+  top:15px;
+  right:15px;
+  font-size:30px;
+  color:#ffcc00;
+  cursor:pointer;
+  z-index:9999;
+  background:#0d0d16;
+  padding:12px 16px;
+  border-radius:14px;
+  box-shadow:0 0 20px rgba(255,204,0,0.5);
+  transition:0.3s;
+}
+.hamburger:hover{
+  transform:scale(1.12);
+}
+
+/* منوی همبرگر */
+.menu{
+  position:fixed;
+  top:0;
+  right:-300px;
+  width:300px;
+  height:100%;
+  background:rgba(10,10,20,0.95);
+  backdrop-filter:blur(18px);
+  border-left:1px solid rgba(255,255,255,0.15);
+  padding:25px;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  transition:0.45s;
+  z-index:9998;
+  box-shadow:-5px 0 25px rgba(0,0,0,0.5);
+
+  /* بالا پایین شدن منو */
+  overflow-y:auto;
+  scrollbar-width:none;
+}
+.menu::-webkit-scrollbar{
+  width:0;
+}
+
+.menu.show{
+  right:0;
+}
+
+.menu a{
+  color:#fff;
+  text-decoration:none;
+  font-size:17px;
+  padding:12px;
+  border-radius:12px;
+  background:rgba(255,255,255,0.06);
+  transition:0.3s;
+  border:1px solid rgba(255,255,255,0.08);
+}
+.menu a:hover{
+  background:#c46cff;
+  transform:translateX(-8px);
+  box-shadow:0 0 15px rgba(196,108,255,0.6);
+}
+
+/* بخش تماس */
+.contact-box{
+  margin-top:20px;
+  padding:14px;
+  background:rgba(255,255,255,0.08);
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,0.15);
+  color:#ffcc00;
+  font-size:15px;
+  line-height:1.7;
+  box-shadow:0 0 15px rgba(255,204,0,0.3);
+}
+.contact-box b{
+  font-size:18px;
+  color:#fff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- دکمه همبرگر -->
+<div class="hamburger" onclick="toggleMenu()">☰</div>
+
+<!-- منوی همبرگر -->
+<div id="menu" class="menu">
+
+  <a href="index.html">خانه</a>
+  <a href="playlist.html">پلی‌لیست</a>
+  <a href="ranking.html">رتبه‌بندی</a>
+  <a href="artists.html">هنرمندان</a>
+  <a href="genres.html">ژانرها</a>
+  <a href="tags.html">تگ‌ها</a>
+  <a href="new.html">جدیدترین آهنگ‌ها</a>
+  <a href="popular.html">محبوب‌ترین‌ها</a>
+
+  <!-- ایمیل واقعی -->
+  <a href="mailto:Kiarashjahani9@gmail.com?subject=پیام%20به%20کیارش%20از%20VYBE%20MUSIC&body=سلام%20کیارش%20عزیز%2C%0A%0Aمی‌خواستم%20در%20مورد%20سایت%20VYBE%20MUSIC%20بهت%20پیام%20بدم%3A%0A%0A">
+    📩 ارتباط با ما (ارسال ایمیل)
+  </a>
+
+  <a href="admin.html">پنل مدیریت</a>
+
+  <!-- بخش تماس برای قرار گرفتن آهنگ -->
+  <div class="contact-box">
+    برای اینکه آهنگ شما در سایت قرار بگیرد  
+    با شماره زیر تماس بگیرید:
+    <br><br>
+    <b>۰۹۹۲۶۹۵۶۴۰۵</b>
+  </div>
+
+  <a href="#" onclick="logout()">خروج</a>
+
+</div>
+
+<script>
+function toggleMenu(){
+  document.getElementById("menu").classList.toggle("show");
+}
+
+function logout(){
+  alert("خارج شدی ✔");
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+  
+</html>

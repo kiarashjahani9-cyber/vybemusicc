@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>پنل مدیریت | VYBE MUSIC</title>
+
+<style>
+body{
+  background:#050510;
+  color:#fff;
+  font-family:'Vazirmatn',sans-serif;
+  padding:20px;
+}
+.wrapper{
+  max-width:480px;
+  margin:40px auto;
+  background:#0f0f1c;
+  padding:20px;
+  border-radius:16px;
+  box-shadow:0 0 25px rgba(196,108,255,0.5);
+}
+input, button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:10px;
+  border:none;
+}
+button{
+  background:#c46cff;
+  color:#fff;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper" id="loginBox">
+  <h2>ورود به پنل مدیریت</h2>
+  <input id="password" type="password" placeholder="رمز را وارد کنید">
+  <button onclick="login()">ورود</button>
+</div>
+
+<div class="wrapper" id="panelBox" style="display:none;">
+  <h2>افزودن آهنگ جدید</h2>
+
+  <form action="upload.php" method="POST" enctype="multipart/form-data">
+
+    <input name="title" placeholder="نام آهنگ" required>
+    <input name="artist" placeholder="نام خواننده" required>
+
+    <label>فایل آهنگ (MP3):</label>
+    <input type="file" name="music" accept=".mp3" required>
+
+    <label>فایل کاور (JPG/PNG):</label>
+    <input type="file" name="cover" accept=".jpg,.jpeg,.png" required>
+
+    <button type="submit">آپلود و ثبت آهنگ</button>
+  </form>
+</div>
+
+<script>
+const ADMIN_PASSWORD = "kiarash405";
+let attempts = 0;
+
+function login(){
+  const pass = document.getElementById("password").value;
+
+  if(pass === ADMIN_PASSWORD){
+    document.getElementById("loginBox").style.display = "none";
+    document.getElementById("panelBox").style.display = "block";
+  }else{
+    attempts++;
+    alert("رمز اشتباه است ❌");
+
+    if(attempts >= 3){
+      alert("۳ بار اشتباه زدی — از سایت خارج می‌شی ❌");
+      window.location.href = "index.html";
+    }
+  }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VYBE MUSIC – ورود / ثبت‌نام</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a12;color:#fff;font-family:sans-serif;overflow-x:hidden}
+.header{width:100%;padding:14px;background:#0f0f18;border-bottom:1px solid #2a2a3a;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:20px;font-weight:bold;color:#c46cff}
+.main{padding:20px}
+.form-box{background:#12121c;border:1px solid #2a2a3a;border-radius:14px;padding:16px;max-width:360px;margin:0 auto;margin-top:20px}
+.form-title{text-align:center;font-size:18px;color:#d08cff;margin-bottom:10px}
+label{display:block;font-size:14px;margin-top:10px;margin-bottom:4px}
+input{width:100%;padding:8px;border-radius:8px;border:1px solid #333;background:#0f0f18;color:#fff}
+.btn{width:100%;margin-top:12px;padding:10px;border-radius:10px;background:#c46cff;color:#fff;font-weight:bold;border:none}
+.msg{text-align:center;font-size:13px;color:#bbb;margin-top:10px}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="logo">VYBE MUSIC</div>
+</header>
+<main class="main">
+  <div class="form-box">
+    <div class="form-title">ورود / ثبت‌نام</div>
+    <label>نام کاربری</label>
+    <input id="username" type="text">
+    <label>رمز عبور</label>
+    <input id="password" type="password">
+    <button class="btn" onclick="login()">ورود</button>
+    <div id="msg" class="msg"></div>
+  </div>
+</main>
+<script>
+function login(){
+  const u=document.getElementById("username").value.trim();
+  const p=document.getElementById("password").value.trim();
+  if(!u || !p){
+    document.getElementById("msg").innerText="نام کاربری و رمز را وارد کن.";
+    return;
+  }
+  localStorage.setItem("vybe_user",u);
+  document.getElementById("msg").innerText="ورود موفق بود، "+u+" ✅";
+}
+</script>
+</body>
+</html>
